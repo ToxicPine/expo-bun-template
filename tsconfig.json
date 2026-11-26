@@ -1,0 +1,21 @@
+{
+  "files": [],
+  "include": [],
+  "references": [
+    {
+      "path": "./apps/mobile"
+    },
+    {
+      "path": "./apps/mobile/tsconfig.ios.json"
+    },
+    {
+      "path": "./apps/mobile/tsconfig.android.json"
+    },
+    {
+      "path": "./apps/mobile/tsconfig.web.json"
+    },
+    {
+      "path": "./apps/mobile/convex"
+    }
+  ]
+}

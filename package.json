@@ -1,0 +1,27 @@
+{
+  "name": "expo-bun-template",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "typecheck": "bun check",
+    "lint": "bun lint --no-script --deny-warnings",
+    "read:list-expo-ui-primitives": "bun .agents/skills/expo-ui/scripts/list-components.js .",
+    "read:search-expo-docs": "bunx --bun @expo/agent-cli docs:search --limit 5 --json --no-followups",
+    "read:search-tanstack-docs": "bunx --bun @tanstack/cli search-docs --limit 5 --json",
+    "read:list-tanstack-skills": "bunx --bun @tanstack/intent@latest list --json --no-notices",
+    "agents:sync": "cd apps/mobile && bunx @expo/agent-cli skills:sync --agent codex --agent claude-code && bunx @expo/agent-cli docs:sync",
+    "agents:setup": "cd apps/mobile && bunx @expo/agent-cli agents:setup --yes --project --agent codex --agent claude-code --no-agents-md"
+  },
+  "packageManager": "bun@1.4.5-canary.20261125.1",
+  "engines": {
+    "bun": "^1.4.5 || 1.4.6-canary.1",
+    "node": "^22.13.0 || ^24.3.0 || ^26.0.0"
+  },
+  "patchedDependencies": {
+    "@expo/require-utils@58.0.6": "patches/@expo%2Frequire-utils@58.0.6.patch",
+    "@expo/image-utils@0.12.7": "patches/@expo%2Fimage-utils@0.12.7.patch",
+    "@expo/agent-cli@1.0.35": "patches/@expo%2Fagent-cli@1.0.35.patch"
+  }
+}
