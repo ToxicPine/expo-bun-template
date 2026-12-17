@@ -11,12 +11,12 @@
 stdenv.mkDerivation {
   pname = "hermesc";
   # Match bun.lock's hermes-compiler source and bytecode format.
-  version = "260318099.0.4";
+  version = "260318099.0.5";
   src = fetchFromGitHub {
     owner = "facebook";
     repo = "hermes";
-    rev = "d412d3bd851278712c20cca25d094e32641a0465";
-    hash = "sha256-ZH1BraxaRsEs/uGlJ8oXrUg/pl2kj8jkdavJ7Ly5JNg=";
+    rev = "9a115f15785851f4ff2747ebb090ddd066fc8ad2";
+    hash = "sha256-OJb3UDHxvoN9euDgpsWb+OO8VSLzxq6CLZw4Vr942hk=";
   };
 
   nativeBuildInputs = [
@@ -27,7 +27,7 @@ stdenv.mkDerivation {
   buildInputs = lib.optionals stdenv.hostPlatform.isLinux [ icu ];
   cmakeFlags = [
     "-DCMAKE_BUILD_TYPE=Release"
-    "-DHERMES_RELEASE_VERSION=260318099.0.4"
+    "-DHERMES_RELEASE_VERSION=260318099.0.5"
     "-DHERMES_ENABLE_TEST_SUITE=OFF"
   ];
   # Only the host compiler; skip VM, other tools, tests, and release LTO.

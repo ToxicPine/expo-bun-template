@@ -1,8 +1,8 @@
-diff --git a/build/cli/4193.index.js b/build/cli/4193.index.js
-index 907e8a6b744b06fe96384336d3cb8d5b999b837b..10cbabf7247a58b8f0a2fccba81a846bc117c5f9 100644
---- a/build/cli/4193.index.js
-+++ b/build/cli/4193.index.js
-@@ -271,13 +271,14 @@ async function isManagedLinkAsync(linkPath) {
+diff --git a/build/cli/9322.index.js b/build/cli/9322.index.js
+index aba5558fad3138b9c6b62146482411ff285b29f5..e2d8b56206a63462711b044db525d9374cd619b6 100644
+--- a/build/cli/9322.index.js
++++ b/build/cli/9322.index.js
+@@ -413,13 +413,14 @@ async function isManagedLinkAsync(linkPath) {
      if (target == null) {
          return false;
      }
@@ -19,7 +19,7 @@ index 907e8a6b744b06fe96384336d3cb8d5b999b837b..10cbabf7247a58b8f0a2fccba81a846b
      await external_fs_default().promises.symlink(target, linkPath, process.platform === 'win32' ? 'junction' : 'dir');
  }
  async function isLinkedToAsync(linkPath, skillPath) {
-@@ -285,7 +286,7 @@ async function isLinkedToAsync(linkPath, skillPath) {
+@@ -427,7 +428,7 @@ async function isLinkedToAsync(linkPath, skillPath) {
      if (target == null) {
          return false;
      }
